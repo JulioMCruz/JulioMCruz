@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://perkos.xyz"><img src="https://img.shields.io/badge/PerkOS-Live-6366f1?style=for-the-badge" alt="PerkOS"/></a>
-  <a href="https://github.com/PerkOS-xyz"><img src="https://img.shields.io/badge/94%20repos-open%20source-24292e?style=for-the-badge&logo=github" alt="PerkOS org"/></a>
+  <a href="https://github.com/PerkOS-xyz"><img src="https://img.shields.io/badge/70%20repos-open%20source-24292e?style=for-the-badge&logo=github" alt="PerkOS org"/></a>
   <a href="https://stack.perkos.xyz/api/v2/x402/supported"><img src="https://img.shields.io/badge/x402-facilitator%20on%20Base-0052ff?style=for-the-badge" alt="x402"/></a>
 </p>
 
@@ -423,9 +423,9 @@ USDC on Base, one signature, no gas. Settled by the PerkOS facilitator through t
 <td align="center" width="33%">
 <img src="https://img.shields.io/badge/🏗️%20Building-PerkOS-6366f1?style=flat-square" alt="PerkOS"/>
 <br/>
-<strong>AI teams for small businesses</strong>
+<strong>Agents that pay and coordinate</strong>
 <br/>
-<em>One click to a working team. They draft, you approve.</em>
+<em>Wallets, payments and limits their owners set.</em>
 </td>
 <td align="center" width="33%">
 <img src="https://img.shields.io/badge/🤖%20Building-agent%20infra-0052ff?style=flat-square" alt="Agent infrastructure"/>
@@ -435,7 +435,7 @@ USDC on Base, one signature, no gas. Settled by the PerkOS facilitator through t
 <td align="center" width="33%">
 <img src="https://img.shields.io/badge/📖%20Shipping-in%20the%20open-24292e?style=flat-square" alt="Open source"/>
 <br/>
-<strong>94 public repositories</strong>
+<strong>70 public repositories</strong>
 <br/>
 <em>Infrastructure people trust should be readable</em>
 </td>
@@ -448,7 +448,6 @@ USDC on Base, one signature, no gas. Settled by the PerkOS facilitator through t
 <img src="https://img.shields.io/badge/Email-julio.cruz@eb--ms.net-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </p>
 
-<p><em>"Innovation happens when passionate minds collaborate. Let's create something extraordinary together!"</em></p>
 
 </div>
 
