@@ -3,16 +3,24 @@
 </p>
 
 
-<h1 align="center">Julio M Cruz</h1>
-<h3 align="center">Software Engineer · AI agent infrastructure · Web3</h3>
+<h1 align="center">Julio M Cruz · 0xJMC</h1>
+<h3 align="center">Web3 Engineer · Smart contracts · x402 payments · Onchain AI agents</h3>
 
-<p align="center"><b>I build AI teams for small businesses.</b></p>
+<p align="center"><b>Building onchain since 2021. Now building agents that hold wallets, pay each other and stay inside limits their owners set.</b></p>
 
-<p>In April 2020 I was an engineer inside the U.S. Small Business Administration when the Paycheck Protection Program launched. Millions of owners hit our servers in the same week, trying to reach the loan that decided whether they survived the year. The system crashed. A very small team, working alongside AWS, had about a week and a half to fix it. Within two weeks over a million small businesses had been approved.</p>
+<p>What I build at <a href="https://perkos.xyz"><b>PerkOS</b></a>:</p>
 
-<p>I have never forgotten who was on the other side of those servers. Not companies. Owners, trying to keep people employed.</p>
+<ul>
+  <li><b>An x402 facilitator in production.</b> Pay-per-request with stablecoins on Base, x402 v2. Check it in one request: <a href="https://stack.perkos.xyz/api/v2/x402/supported">stack.perkos.xyz/api/v2/x402/supported</a>.</li>
+  <li><b>Agents that pay.</b> An AI agent platform on AWS where every agent can pay and get paid, with card and stablecoin payments on one credit ledger.</li>
+  <li><b>Guardrails for agents that trade.</b> Agents buy tokenized stocks from a wallet the owner controls and can revoke, with spending limits and a risk agent that approves every order. Real purchases, verified onchain.</li>
+  <li><b>Smart contracts.</b> Solidity on Base and Celo: a claim vault, an onchain credits contract and an upgradeable receipt anchor.</li>
+  <li><b>Open source tooling.</b> MCP servers, an agent-to-agent plugin on npm and the x402 package family.</li>
+</ul>
 
-<p>I started my career writing software in Lima, Peru, and spent six years building for the U.S. Department of State with a Top Secret clearance. In September 2025 I left that work to build <a href="https://perkos.xyz"><b>PerkOS</b></a> full time: a workspace where a small business hires a team of AI teammates the way it would hire people. They draft, you approve. Idle teammates hibernate to about two cents a month, which is what makes a price a corner shop can actually pay.</p>
+<p>Smart wallets, zero-knowledge projects and 37 hackathon awards along the way. I mentor builders at ETHGlobal events.</p>
+
+<p><sub>Before Web3 full time: six years of secure C#/.NET systems for the U.S. Department of State, and the U.S. Small Business Administration team behind the 2020 Paycheck Protection Program.</sub></p>
 
 <p align="center">
   <a href="https://perkos.xyz"><img src="https://img.shields.io/badge/PerkOS-Live-6366f1?style=for-the-badge" alt="PerkOS"/></a>
