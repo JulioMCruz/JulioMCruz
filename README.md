@@ -4,7 +4,7 @@
 
 
 <h1 align="center">Julio M Cruz · 0xJMC</h1>
-<h3 align="center">Web3 Engineer · Smart contracts on EVM, Solana and Stellar · x402 payments · Onchain AI agents</h3>
+<h3 align="center">Web3 Engineer · Smart contracts on EVM, Solana, Stellar and Stacks · x402 payments · Onchain AI agents</h3>
 
 <p align="center"><b>Building onchain since 2021. Now building agents that hold wallets, pay each other and stay inside limits their owners set.</b></p>
 
@@ -14,10 +14,11 @@
   <li><b>An x402 facilitator in production.</b> Pay-per-request with stablecoins on Base, x402 v2. Check it in one request: <a href="https://stack.perkos.xyz/api/v2/x402/supported">stack.perkos.xyz/api/v2/x402/supported</a>.</li>
   <li><b>Agents that pay.</b> An AI agent platform on AWS where every agent can pay and get paid, with card and stablecoin payments on one credit ledger.</li>
   <li><b>Guardrails for agents that trade.</b> Agents buy tokenized stocks from a wallet the owner controls and can revoke, with spending limits and a risk agent that approves every order. Real purchases, verified onchain.</li>
-  <li><b>Smart contracts on three ecosystems.</b>
+  <li><b>Smart contracts on four ecosystems.</b>
     <ul>
       <li><b>EVM, Solidity:</b> a claim vault and an onchain credits contract on Base and Celo, and an upgradeable receipt anchor.</li>
       <li><b>Solana, Rust and Anchor:</b> programs for an agent registry, agent budgets and payment receipts.</li>
+      <li><b>Stacks, Clarity:</b> agent commerce on Bitcoin in <a href="https://github.com/PerkOS-xyz/PerkOS-Nayori">Nayori</a>, with an agent registry, reputation and job escrow in STX and sBTC, live on Stacks mainnet.</li>
       <li><b>Stellar, Rust and Soroban:</b> a cross-chain bridge, liquidity pool, price oracle and router in <a href="https://github.com/JulioMCruz/StellHydra">StellHydra</a>, a Stellar and Ethereum swap with 1inch.</li>
     </ul>
   </li>
