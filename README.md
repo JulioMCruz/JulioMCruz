@@ -25,7 +25,7 @@
   <li><b>Open source tooling.</b> MCP servers (including <a href="https://github.com/JulioMCruz/Stellar-mcp">one for Stellar and Soroban contracts</a>), an agent-to-agent plugin on npm, the x402 package family and an x402 relayer for Stellar.</li>
 </ul>
 
-<p>Smart wallets, zero-knowledge projects and 37 hackathon awards along the way. I mentor builders at ETHGlobal events.</p>
+<p>Smart wallets, zero-knowledge projects and 30 hackathon prizes along the way. I mentor builders at ETHGlobal events.</p>
 
 <p><sub>Before Web3 full time: six years of secure C#/.NET systems for the U.S. Department of State, and the U.S. Small Business Administration team behind the 2020 Paycheck Protection Program.</sub></p>
 
@@ -45,9 +45,9 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=juliomcruz&label=Profile%20views&color=0e75b6&style=flat" alt="juliomcruz" /> </p>
 
-<h2 align="center">🏆 Selected awards</h2>
+<h2 align="center">🏆 Selected prizes</h2>
 
-<p align="center"><b>37 hackathon awards, 12 of them first places.</b> <a href="https://github.com/JulioMCruz/JulioMCruz/blob/main/AWARDS.md">See all 37 awards</a></p>
+<p align="center"><b>30 hackathon prizes, 6 of them first places.</b> <a href="https://github.com/JulioMCruz/JulioMCruz/blob/main/AWARDS.md">See every prize</a></p>
 
 - **ETHGlobal Lisbon 2026** · [EQLTY](https://ethglobal.com/showcase/eqlty-smqdg) · The Graph, Best AI Use Case of The Graph: **1st place**
 - **ETHGlobal New York 2026** · [Stream Vaults](https://ethglobal.com/showcase/stream-vaults-m9qz5) · Ledger, AI Agents x Ledger: 4th place · Uniswap Foundation, Best Uniswap API Integration: 2nd place

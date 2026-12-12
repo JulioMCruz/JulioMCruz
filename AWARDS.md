@@ -1,14 +1,16 @@
-<h1 align="center">🏆 Hackathon awards</h1>
+<h1 align="center">🏆 Hackathon prizes</h1>
 
 <p align="center"><a href="https://github.com/JulioMCruz">← Back to the profile of @JulioMCruz</a></p>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Total%20Awards-37-gold?style=for-the-badge&logo=trophy&logoColor=white" alt="Total Awards"/>
-  <img src="https://img.shields.io/badge/First%20Place-12-brightgreen?style=for-the-badge&logo=medal&logoColor=white" alt="First Place"/>
-  <img src="https://img.shields.io/badge/Second%20Place-7-blue?style=for-the-badge&logo=medal&logoColor=white" alt="Second Place"/>
-  <img src="https://img.shields.io/badge/Third%20Place-3-orange?style=for-the-badge&logo=medal&logoColor=white" alt="Third Place"/>
-  <img src="https://img.shields.io/badge/Special%20Prizes-15-purple?style=for-the-badge&logo=award&logoColor=white" alt="Special Prizes"/>
+  <img src="https://img.shields.io/badge/Prizes%20won-30-gold?style=for-the-badge&logo=trophy&logoColor=white" alt="Prizes won: 30"/>
+  <img src="https://img.shields.io/badge/First%20Place-6-brightgreen?style=for-the-badge&logo=medal&logoColor=white" alt="First Place"/>
+  <img src="https://img.shields.io/badge/Second%20Place-5-blue?style=for-the-badge&logo=medal&logoColor=white" alt="Second Place"/>
+  <img src="https://img.shields.io/badge/Third%20Place-4-orange?style=for-the-badge&logo=medal&logoColor=white" alt="Third Place"/>
+  <img src="https://img.shields.io/badge/Track%20prizes-15-purple?style=for-the-badge&logo=award&logoColor=white" alt="Track prizes: 15"/>
 </div>
+
+<p align="center">30 prizes won: first, second and third places plus named track prizes. The list below also shows 10 pool prizes and 4 finalist or top 5 mentions, which are not counted in the 30.</p>
 
 <br/>
 
@@ -16,27 +18,27 @@
   <table>
     <tr>
       <td align="center">
-        <img src="https://img.shields.io/badge/2026-7%20Awards-ff4757?style=flat-square&logo=calendar" alt="2026"/>
+        <img src="https://img.shields.io/badge/2026-6%20Prizes-ff4757?style=flat-square&logo=calendar" alt="2026"/>
         <br/>
         <strong>🔥 Active Year</strong>
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/2025-11%20Awards-ff6b6b?style=flat-square&logo=calendar" alt="2025"/>
+        <img src="https://img.shields.io/badge/2025-6%20Prizes-ff6b6b?style=flat-square&logo=calendar" alt="2025"/>
         <br/>
         <strong>💪 Strong Year</strong>
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/2024-8%20Awards-4ecdc4?style=flat-square&logo=calendar" alt="2024"/>
+        <img src="https://img.shields.io/badge/2024-9%20Prizes-4ecdc4?style=flat-square&logo=calendar" alt="2024"/>
         <br/>
         <strong>🚀 Peak Performance</strong>
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/2023-10%20Awards-45b7d1?style=flat-square&logo=calendar" alt="2023"/>
+        <img src="https://img.shields.io/badge/2023-9%20Prizes-45b7d1?style=flat-square&logo=calendar" alt="2023"/>
         <br/>
         <strong>🌟 Record Year</strong>
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/2022-1%20Award-96ceb4?style=flat-square&logo=calendar" alt="2022"/>
+        <img src="https://img.shields.io/badge/2022-Finalist-96ceb4?style=flat-square&logo=calendar" alt="2022"/>
         <br/>
         <strong>🌱 Beginning</strong>
       </td>
@@ -46,7 +48,7 @@
 
 ---
 
-## 🗓️ **2026 Achievements** `7 Awards`
+## 🗓️ **2026 Achievements** `6 Prizes`
 
 <table>
 <tr>
@@ -83,7 +85,7 @@
 
 ---
 
-## 🗓️ **2025 Achievements** `11 Awards`
+## 🗓️ **2025 Achievements** `6 Prizes`
 
 <details>
 <summary><strong>🔽 Click to expand 2025 awards</strong></summary>
@@ -141,7 +143,7 @@
 
 ---
 
-## 🗓️ **2024 Achievements** `8 Awards`
+## 🗓️ **2024 Achievements** `9 Prizes`
 
 <details>
 <summary><strong>🔽 Click to expand 2024 awards</strong></summary>
@@ -199,7 +201,7 @@
 
 ---
 
-## 🗓️ **2023 Achievements** `10 Awards`
+## 🗓️ **2023 Achievements** `9 Prizes`
 
 <details>
 <summary><strong>🔽 Click to expand 2023 awards</strong></summary>
@@ -256,7 +258,7 @@
 
 ---
 
-## 🗓️ **2022 Achievements** `1 Award`
+## 🗓️ **2022 Achievements** `Finalist`
 
 <details>
 <summary><strong>🔽 Click to expand 2022 awards</strong></summary>
@@ -276,24 +278,24 @@
 <table>
 <tr>
 <td align="center">
-<img src="https://img.shields.io/badge/🥇%20First%20Place-12%20Awards-gold?style=for-the-badge" alt="First Place"/>
+<img src="https://img.shields.io/badge/🥇%20First%20Place-6%20Prizes-gold?style=for-the-badge" alt="First Place"/>
 <br/>
-<strong>32% of awards</strong>
+<strong>20% of prizes</strong>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/🥈%20Second%20Place-7%20Awards-silver?style=for-the-badge" alt="Second Place"/>
+<img src="https://img.shields.io/badge/🥈%20Second%20Place-5%20Prizes-silver?style=for-the-badge" alt="Second Place"/>
 <br/>
-<strong>19% of awards</strong>
+<strong>17% of prizes</strong>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/🥉%20Third%20Place-3%20Awards-cd7f32?style=for-the-badge" alt="Third Place"/>
+<img src="https://img.shields.io/badge/🥉%20Third%20Place-4%20Prizes-cd7f32?style=for-the-badge" alt="Third Place"/>
 <br/>
-<strong>8% of awards</strong>
+<strong>13% of prizes</strong>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/🎖️%20Special%20Prizes-15%20Awards-purple?style=for-the-badge" alt="Special Prizes"/>
+<img src="https://img.shields.io/badge/🎖️%20Track%20Prizes-15%20Prizes-purple?style=for-the-badge" alt="Track prizes"/>
 <br/>
-<strong>41% of awards</strong>
+<strong>50% of prizes</strong>
 </td>
 </tr>
 </table>
