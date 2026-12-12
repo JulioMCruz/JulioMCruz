@@ -1,5 +1,5 @@
 <p dir="auto">
-<img src="/assets/artizen-header.jpg" alt="Julio M Cruz" style="max-width: 100%;">
+<img src="/assets/agentic-cloud-header.jpg" alt="Julio M Cruz, software engineer in AI orchestration: an agentic cloud architecture with an orchestrator, agents, tools, guardrails and verified results" style="max-width: 100%;">
 </p>
 
 
