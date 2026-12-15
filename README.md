@@ -3,7 +3,7 @@
 </p>
 
 
-<h1 align="center">Julio M Cruz · 0xJMC</h1>
+<h1 align="center">Julio M Cruz</h1>
 <h3 align="center">Web3 Engineer · Smart contracts on EVM, Solana, Stellar and Stacks · x402 payments · Onchain AI agents</h3>
 
 <p align="center"><b>Building onchain since 2021. Now building agents that hold wallets, pay each other and stay inside limits their owners set.</b></p>
